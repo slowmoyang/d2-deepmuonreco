@@ -1,0 +1,8 @@
+name: d2lang
+channels:
+  - conda-forge
+dependencies:
+  - d2=0.7.0
+  - just=1.40.0
+  - fd-find=10.2.0
+  - r-rsvg=2.6.1
